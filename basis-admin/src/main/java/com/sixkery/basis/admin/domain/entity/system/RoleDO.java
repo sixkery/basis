@@ -5,11 +5,9 @@ import com.baomidou.mybatisplus.annotation.IdType;
 import java.util.Date;
 import com.baomidou.mybatisplus.annotation.TableId;
 import java.io.Serializable;
-import io.swagger.annotations.ApiModel;
-import io.swagger.annotations.ApiModelProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
-
 /**
  * <p>
  * 角色表
@@ -21,29 +19,20 @@ import lombok.EqualsAndHashCode;
 @Data
 @EqualsAndHashCode(callSuper = false)
 @TableName("tb_role")
-@ApiModel(value="Role对象", description="角色表")
+    @Schema(description = "角色表")
 public class RoleDO implements Serializable {
-
     private static final long serialVersionUID = 1L;
-
-    @ApiModelProperty(value = "角色ID")
+    @Schema(description = "角色ID")
     @TableId(value = "id", type = IdType.AUTO)
     private Long id;
-
-    @ApiModelProperty(value = "角色名称")
+    @Schema(description = "角色名称")
     private String roleName;
-
-    @ApiModelProperty(value = "角色描述")
+    @Schema(description = "角色描述")
     private String remark;
-
-    @ApiModelProperty(value = "创建时间")
+    @Schema(description = "创建时间")
     private Date createTime;
-
-    @ApiModelProperty(value = "修改时间")
+    @Schema(description = "修改时间")
     private Date modifiedTime;
-
-    @ApiModelProperty(value = "是否可用,0:不可用，1：可用")
+    @Schema(description = "是否可用,0:不可用，1：可用")
     private Integer status;
-
-
 }

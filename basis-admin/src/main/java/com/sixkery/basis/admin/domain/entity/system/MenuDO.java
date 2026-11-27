@@ -3,7 +3,7 @@ package com.sixkery.basis.admin.domain.entity.system;
 import com.baomidou.mybatisplus.annotation.IdType;
 import com.baomidou.mybatisplus.annotation.TableId;
 import com.baomidou.mybatisplus.annotation.TableName;
-import io.swagger.annotations.ApiModel;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 import lombok.EqualsAndHashCode;
 
@@ -20,7 +20,7 @@ import java.io.Serializable;
 @Data
 @EqualsAndHashCode(callSuper = false)
 @TableName("t_menu")
-@ApiModel(value = "Menu对象", description = "菜单表")
+    @Schema(description = "菜单表")
 public class MenuDO implements Serializable {
 
     private static final long serialVersionUID = 1L;

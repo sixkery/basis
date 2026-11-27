@@ -2,7 +2,7 @@ package com.sixkery.basis.es.domain.esentity;
 
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import com.fasterxml.jackson.annotation.JsonProperty;
-import io.swagger.annotations.ApiModelProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 import lombok.NoArgsConstructor;
 
@@ -39,35 +39,35 @@ public class QuantumKolEntity {
     @JsonProperty("kw_url")
     private String kwUrl;
 
-    @ApiModelProperty("是否限流")
+    @Schema(description = "是否限流")
     @JsonProperty("bool_controlStatus")
     private Boolean boolControlStatus;
 
-    @ApiModelProperty("限流原因")
+    @Schema(description = "限流原因")
     @JsonProperty("kw_controlReason")
     private String kwControlReason;
 
-    @ApiModelProperty("限流时间")
+    @Schema(description = "限流时间")
     @JsonProperty("kw_controlReleaseTime")
     private String kwControlReleaseTime;
 
-    @ApiModelProperty("是否认证")
+    @Schema(description = "是否认证")
     @JsonProperty("bool_verified")
     private Boolean boolVerified;
 
-    @ApiModelProperty("认证原因")
+    @Schema(description = "认证原因")
     @JsonProperty("tkw_verifiedReason")
     private String tkwVerifiedReason;
 
-    @ApiModelProperty("是否是达人")
+    @Schema(description = "是否是达人")
     @JsonProperty("bool_isStar")
     private Boolean boolIsStar;
 
-    @ApiModelProperty("社会关系")
+    @Schema(description = "社会关系")
     @JsonProperty("kw_socialStatusTag")
     private List<String> kwSocialStatusTag;
 
-    @ApiModelProperty("社会身份")
+    @Schema(description = "社会身份")
     @JsonProperty("kw_socialNetworkTag")
     private List<String> kwSocialNetworkTag;
 
@@ -87,18 +87,18 @@ public class QuantumKolEntity {
     @JsonProperty("kw_fansAge")
     private String kwFansAge;
 
-    @ApiModelProperty("八大人群")
+    @Schema(description = "八大人群")
     @JsonProperty("kw_fansTarget")
     private String kwFansTarget;
 
     @JsonProperty("long_followersCount")
     private Long longFollowersCount;
 
-    @ApiModelProperty("月深度用户数")
+    @Schema(description = "月深度用户数")
     @JsonProperty("long_inter")
     private Long longInter;
 
-    @ApiModelProperty("月连接用户数")
+    @Schema(description = "月连接用户数")
     @JsonProperty("long_cover")
     private Long longCover;
 
@@ -176,19 +176,19 @@ public class QuantumKolEntity {
     @JsonProperty("double_explosiveTextRate")
     private Double doubleExplosiveTextRate;
 
-    @ApiModelProperty("30d帖子数量")
+    @Schema(description = "30d帖子数量")
     @JsonProperty("long_postCount30d")
     private Long longPostCount30d;
 
-    @ApiModelProperty("90d帖子数量")
+    @Schema(description = "90d帖子数量")
     @JsonProperty("long_postCount90d")
     private Long longPostCount90d;
 
-    @ApiModelProperty("30d帖子阅读中位数")
+    @Schema(description = "30d帖子阅读中位数")
     @JsonProperty("double_readCountMedian")
     private Double doubleReadCountMedian;
 
-    @ApiModelProperty("90d帖子阅读中位数")
+    @Schema(description = "90d帖子阅读中位数")
     @JsonProperty("double_readCountMedian90d")
     private Double doubleReadCountMedian90d;
 
@@ -241,26 +241,26 @@ public class QuantumKolEntity {
     @JsonProperty("long_blackHorseRank")
     private Long longBlackHorseRank;
 
-    @ApiModelProperty("30天帖子计算的数据")
+    @Schema(description = "30天帖子计算的数据")
     @JsonProperty("object_postIndex30d")
     private ObjectPostIndex objectPostIndex30d;
 
-    @ApiModelProperty("90天帖子计算的数据")
+    @Schema(description = "90天帖子计算的数据")
     @JsonProperty("object_postIndex90d")
     private ObjectPostIndex objectPostIndex90d;
 
 
-    @ApiModelProperty("30天商单帖子计算的数据")
+    @Schema(description = "30天商单帖子计算的数据")
     @JsonProperty("object_postStar30d")
     private ObjectPost30d objectPostStar30d;
 
 
-    @ApiModelProperty("30天非商单帖子计算的数据")
+    @Schema(description = "30天非商单帖子计算的数据")
     @JsonProperty("object_postPerson30d")
     private ObjectPost30d objectPostPerson30d;
 
     @JsonProperty("kw_secUid")
-    @ApiModelProperty("抖音达人主页的 id")
+    @Schema(description = "抖音达人主页的 id")
     private String kwSecUid;
 
     @NoArgsConstructor
@@ -268,87 +268,87 @@ public class QuantumKolEntity {
     @JsonIgnoreProperties(ignoreUnknown = true)
     public static class ObjectPost30d {
 
-        @ApiModelProperty("互动中位数")
+    @Schema(description = "互动中位数")
         @JsonProperty("long_interactionMedian")
         private Long longInteractionMedian;
 
-        @ApiModelProperty("互动平均数")
+    @Schema(description = "互动平均数")
         @JsonProperty("Long_interactionAvg")
         private Long longInteractionAvg;
 
-        @ApiModelProperty("互动数")
+    @Schema(description = "互动数")
         @JsonProperty("long_interaction")
         private Long longInteraction;
 
-        @ApiModelProperty("帖子数")
+    @Schema(description = "帖子数")
         @JsonProperty("long_postCount")
         private Long longPostCount;
 
-        @ApiModelProperty("曝文率")
+    @Schema(description = "曝文率")
         @JsonProperty("double_explosiveTextRate")
         private Double doubleExplosiveTextRate;
 
-        @ApiModelProperty("点赞中位数")
+    @Schema(description = "点赞中位数")
         @JsonProperty("long_likeMedian")
         private Long longLikeMedian;
 
-        @ApiModelProperty("评论中位数")
+    @Schema(description = "评论中位数")
         @JsonProperty("long_commentMedian")
         private Long longCommentMedian;
 
-        @ApiModelProperty("分享中位数")
+    @Schema(description = "分享中位数")
         @JsonProperty("long_shareMedian")
         private Long longShareMedian;
 
-        @ApiModelProperty("阅读中位数")
+    @Schema(description = "阅读中位数")
         @JsonProperty("long_readMedian")
         private Long longReadMedian;
 
-        @ApiModelProperty("收藏中位数")
+    @Schema(description = "收藏中位数")
         @JsonProperty("long_collectMedian")
         private Long longCollectMedian;
 
-        @ApiModelProperty("投币中位数")
+    @Schema(description = "投币中位数")
         @JsonProperty("long_coinCountMedian")
         private Long longCoinCountMedian;
 
-        @ApiModelProperty("弹幕中位数")
+    @Schema(description = "弹幕中位数")
         @JsonProperty("long_danmuCountMedian")
         private Long longDanmuCountMedian;
 
-        @ApiModelProperty("曝光中位数")
+    @Schema(description = "曝光中位数")
         @JsonProperty("long_impMedian")
         private Long longImpMedian;
 
-        @ApiModelProperty("曝光平均数")
+    @Schema(description = "曝光平均数")
         @JsonProperty("long_impAvg")
         private Long longImpAvg;
 
-        @ApiModelProperty("点赞平均数")
+    @Schema(description = "点赞平均数")
         @JsonProperty("long_likeAvg")
         private Long longLikeAvg;
 
-        @ApiModelProperty("评论平均数")
+    @Schema(description = "评论平均数")
         @JsonProperty("long_commentAvg")
         private Long longCommentAvg;
 
-        @ApiModelProperty("分享平均数")
+    @Schema(description = "分享平均数")
         @JsonProperty("long_shareAvg")
         private Long longShareAvg;
 
-        @ApiModelProperty("阅读平均数")
+    @Schema(description = "阅读平均数")
         @JsonProperty("long_readAvg")
         private Long longReadAvg;
 
-        @ApiModelProperty("收藏平均数")
+    @Schema(description = "收藏平均数")
         @JsonProperty("long_collectAvg")
         private Long longCollectAvg;
 
-        @ApiModelProperty("投币平均数")
+    @Schema(description = "投币平均数")
         @JsonProperty("long_coinCountAvg")
         private Long longCoinCountAvg;
 
-        @ApiModelProperty("弹幕平均数")
+    @Schema(description = "弹幕平均数")
         @JsonProperty("long_danmuCountAvg")
         private Long longDanmuCountAvg;
 

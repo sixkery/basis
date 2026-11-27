@@ -37,23 +37,11 @@
 		</dependency>
 
 
-		<!--swagger-->
-		<dependency>
-			<groupId>io.springfox</groupId>
-			<artifactId>springfox-swagger2</artifactId>
-			<version>${swagger2.version}</version>
-		</dependency>
-		<dependency>
-			<groupId>io.springfox</groupId>
-			<artifactId>springfox-swagger-ui</artifactId>
-			<version>${swagger2.version}</version>
-		</dependency>
-
-		<!--swagger ui 增强依赖-->
+		<!--API 文档 (springdoc + knife4j)-->
 		<dependency>
 			<groupId>com.github.xiaoymin</groupId>
-			<artifactId>knife4j-spring-boot-starter</artifactId>
-			<version>2.0.7</version>
+			<artifactId>knife4j-openapi3-spring-boot-starter</artifactId>
+			<version>3.0.3</version>
 		</dependency>
 
 		<dependency>
@@ -68,9 +56,9 @@
 		</dependency>
 
 		<dependency>
-			<groupId>com.alibaba</groupId>
-			<artifactId>fastjson</artifactId>
-			<version>1.2.83</version>
+			<groupId>com.alibaba.fastjson2</groupId>
+			<artifactId>fastjson2-extension</artifactId>
+			<version>2.0.53</version>
 		</dependency>
 
 

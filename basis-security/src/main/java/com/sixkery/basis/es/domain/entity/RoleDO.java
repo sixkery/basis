@@ -1,6 +1,6 @@
 package com.sixkery.basis.es.domain.entity;
 
-import io.swagger.annotations.ApiModelProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 
@@ -12,13 +12,13 @@ import lombok.Data;
 @AllArgsConstructor
 public class RoleDO {
 
-    @ApiModelProperty(value = "id")
+    @Schema(description = "id")
     private String id;
 
-    @ApiModelProperty(value = "角色名 以ROLE_开头")
+    @Schema(description = "角色名 以ROLE_开头")
     private String name;
 
-    @ApiModelProperty(value = "备注")
+    @Schema(description = "备注")
     private String description;
 
 

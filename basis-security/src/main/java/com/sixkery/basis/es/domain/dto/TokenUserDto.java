@@ -1,6 +1,6 @@
 package com.sixkery.basis.es.domain.dto;
 
-import io.swagger.annotations.ApiModelProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.AllArgsConstructor;
 import lombok.Data;
 import lombok.NoArgsConstructor;
@@ -14,13 +14,13 @@ import java.util.List;
 @AllArgsConstructor
 @NoArgsConstructor
 public class TokenUserDto {
-    @ApiModelProperty(value = "用户名")
+    @Schema(description = "用户名")
     private String username;
 
-    @ApiModelProperty(value = "权限")
+    @Schema(description = "权限")
     private List<String> permissions;
 
 
-    @ApiModelProperty(value = "是否保存登录")
+    @Schema(description = "是否保存登录")
     private Boolean saveLogin;
 }

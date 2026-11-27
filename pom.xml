@@ -38,7 +38,7 @@
 		<spring-boot.version>3.5.7</spring-boot.version>
 		<docker.maven.plugin.version>1.1.0</docker.maven.plugin.version>
 		<druid.version>1.1.10</druid.version>
-		<swagger2.version>2.7.0</swagger2.version>
+		<springdoc.version>1.7.0</springdoc.version>
 		<mybatis-generator.version>1.3.7</mybatis-generator.version>
 		<mybatis.version>3.4.6</mybatis.version>
 		<spring-data-commons.version>2.1.5.RELEASE</spring-data-commons.version>
@@ -67,9 +67,9 @@
 				<version>${spring-boot.version}</version>
 			</dependency>
 			<dependency>
-				<groupId>mysql</groupId>
-				<artifactId>mysql-connector-java</artifactId>
-				<version>8.0.33</version>
+				<groupId>com.mysql</groupId>
+				<artifactId>mysql-connector-j</artifactId>
+				<version>9.1.0</version>
 			</dependency>
 			<dependency>
 				<groupId>org.springframework.boot</groupId>

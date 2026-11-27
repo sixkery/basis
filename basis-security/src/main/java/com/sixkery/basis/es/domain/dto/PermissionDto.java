@@ -1,6 +1,6 @@
 package com.sixkery.basis.es.domain.dto;
 
-import io.swagger.annotations.ApiModelProperty;
+import io.swagger.v3.oas.annotations.media.Schema;
 import lombok.Data;
 
 /**
@@ -8,9 +8,9 @@ import lombok.Data;
  */
 @Data
 public class PermissionDto {
-    @ApiModelProperty(value = "菜单标题")
+    @Schema(description = "菜单标题")
     private String title;
 
-    @ApiModelProperty(value = "页面路径/资源链接url")
+    @Schema(description = "页面路径/资源链接url")
     private String path;
 }

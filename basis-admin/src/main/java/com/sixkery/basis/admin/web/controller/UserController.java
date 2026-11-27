@@ -7,8 +7,8 @@ import com.sixkery.basis.admin.service.UserService;
 import com.sixkery.basis.admin.web.dto.form.UserDTO;
 import com.sixkery.basis.admin.web.dto.form.UserFormDTO;
 import com.sixkery.response.ApiResponses;
-import io.swagger.annotations.Api;
-import io.swagger.annotations.ApiOperation;
+import io.swagger.v3.oas.annotations.tags.Tag;
+import io.swagger.v3.oas.annotations.Operation;
 import org.springframework.beans.BeanUtils;
 import org.springframework.web.bind.annotation.*;
 
@@ -22,7 +22,7 @@ import javax.annotation.Resource;
  * @author sixkery
  * @since 2020-11-27
  */
-@Api(value = "系统用户模块", tags = "系统用户接口")
+    @Tag(name = "系统用户接口")
 @RestController
 @RequestMapping("/user")
 public class UserController {
@@ -30,20 +30,20 @@ public class UserController {
     @Resource
     private UserService userService;
 
-    @ApiOperation(value = "登录", notes = "登录")
+    @Operation(summary = "登录", description = "登录")
     @PostMapping("/login")
     public ApiResponses<UserDTO> login(@RequestBody UserDTO userDTO) {
         return ApiResponses.ok(userService.login(userDTO));
     }
 
-    @ApiOperation(value = "用户列表", notes = "查询所有用户信息")
+    @Operation(summary = "用户列表", description = "查询所有用户信息")
     @GetMapping("/findAll")
     public ApiResponses<PageInfo<UserDO>> findAll() {
         return ApiResponses.ok(userService.findAll());
     }
 
 
-    @ApiOperation(value = "查询单个用户", notes = "根据ID查询单个用户")
+    @Operation(summary = "查询单个用户", description = "根据ID查询单个用户")
     @GetMapping("/{id}")
     public ApiResponses findOne(@PathVariable("id") Long id) {
 
@@ -53,7 +53,7 @@ public class UserController {
         return ApiResponses.ok(userDto);
     }
 
-    @ApiOperation(value = "新增用户", notes = "新增用户")
+    @Operation(summary = "新增用户", description = "新增用户")
     @PostMapping("/insert")
     public ApiResponses insert(@RequestBody UserFormDTO userForm) {
 
